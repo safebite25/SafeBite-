@@ -1,0 +1,2 @@
+# SafeBite-
+Allergy awareness app
